@@ -1,0 +1,6 @@
+{
+  "name": "VeloDrop",
+  "description": "Private, account-free peer-to-peer local-network file sharing app with NSD discovery, end-to-end encrypted transfers, QR pairing, and transfer history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

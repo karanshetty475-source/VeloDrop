@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">VeloDrop</string>
+    <string name="tagline">Share freely. Connect instantly.</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Continue</string>
+    <string name="onboarding_start">Get Started</string>
+    <string name="onboarding_title_1">Share Without Limits</string>
+    <string name="onboarding_body_1">Send high-resolution photos, 4K videos, archives, documents, and entire folders at full local-network speed.</string>
+    <string name="onboarding_title_2">Your Files Stay Yours</string>
+    <string name="onboarding_body_2">Direct peer-to-peer transfers secured with ephemeral ECDH P-256 key exchange, AES-256-GCM encryption, and SHA-256 checks.</string>
+    <string name="onboarding_title_3">Connect. Select. Send.</string>
+    <string name="onboarding_body_3">Automatic nearby discovery over Wi-Fi or instant QR pairing—zero accounts, zero cloud uploads.</string>
+    <string name="home_greeting">Ready to share?</string>
+    <string name="action_send_files">Send Files</string>
+    <string name="action_receive_files">Receive Files</string>
+    <string name="action_select_recipient">Select Recipient</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+</resources>
